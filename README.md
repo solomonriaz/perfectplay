@@ -7,6 +7,11 @@ the right answer to every position, so there is no need to guess how good a
 move was. With 100 simulated games per move, search finds a perfect move 84% of the
 time. With 3,000 it is still only 91%.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="More simulations help, with less and less to gain. none, a random move 34%; 10 48%; 30 68%; 100 84%; 300 87%; 1,000 90%; 3,000 91%">
+</picture>
+
 ## Inspired by Google DeepMind
 
 [AlphaZero](https://deepmind.google/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/)
